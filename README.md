@@ -1,5 +1,7 @@
 # JEWAM
 
+[Project Page](https://forgetable233.github.io/JEWAM/) | [ModelScope Checkpoints](https://modelscope.cn/models/ReZero0/JEWAM)
+
 ![JEWAM Teaser](assets/teaser.png)
 
 ## Environment Setup (`uv`)
@@ -134,7 +136,15 @@ Runs write `config.full.yaml`, periodic weights under `checkpoints/`, and `final
 
 ## Evaluation
 
-Place checkpoints at `ckpts/navsim/steps_20000_pytorch_model.pt` and `ckpts/b2d/final_model/pytorch_model.pt` (or override `CKPT_PATH` and `CONFIG_YAML`).
+Download the released checkpoints from [ModelScope (`ReZero0/JEWAM`)](https://modelscope.cn/models/ReZero0/JEWAM) into `ckpts/` (expected paths: `ckpts/navsim/steps_20000_pytorch_model.pt` and `ckpts/b2d/final_model/pytorch_model.pt`):
+
+```bash
+modelscope download --model ReZero0/JEWAM --local_dir ckpts \
+  navsim/steps_20000_pytorch_model.pt \
+  navsim/config.yaml \
+  b2d/final_model/pytorch_model.pt \
+  b2d/config.yaml
+```
 
 ```bash
 # Checkpoint load and single-pass inference check
