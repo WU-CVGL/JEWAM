@@ -1,6 +1,6 @@
 # JEWAM
 
-[Project Page](https://forgetable233.github.io/JEWAM/) | [ModelScope Checkpoints](https://modelscope.cn/models/ReZero0/JEWAM)
+[Project Page](https://forgetable233.github.io/JEWAM/) | [Hugging Face](https://huggingface.co/RestartZero/JEWAM) | [ModelScope](https://modelscope.cn/models/ReZero0/JEWAM)
 
 ![JEWAM Teaser](assets/teaser.png)
 
@@ -136,7 +136,20 @@ Runs write `config.full.yaml`, periodic weights under `checkpoints/`, and `final
 
 ## Evaluation
 
-Download the released checkpoints from [ModelScope (`ReZero0/JEWAM`)](https://modelscope.cn/models/ReZero0/JEWAM) into `ckpts/` (expected paths: `ckpts/navsim/steps_20000_pytorch_model.pt` and `ckpts/b2d/final_model/pytorch_model.pt`):
+Download the released checkpoints from [Hugging Face (`RestartZero/JEWAM`)](https://huggingface.co/RestartZero/JEWAM) or [ModelScope (`ReZero0/JEWAM`)](https://modelscope.cn/models/ReZero0/JEWAM) into `ckpts/` (expected paths: `ckpts/navsim/steps_20000_pytorch_model.pt` and `ckpts/b2d/final_model/pytorch_model.pt`).
+
+**Hugging Face**
+
+```bash
+hf download RestartZero/JEWAM \
+  navsim/steps_20000_pytorch_model.pt \
+  navsim/config.yaml \
+  b2d/final_model/pytorch_model.pt \
+  b2d/config.yaml \
+  --local-dir ckpts
+```
+
+**ModelScope**
 
 ```bash
 modelscope download --model ReZero0/JEWAM --local_dir ckpts \
