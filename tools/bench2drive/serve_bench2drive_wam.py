@@ -14,8 +14,8 @@ from PIL import Image
 def load_model(checkpoint, device, config=None):
     import torch
     from omegaconf import OmegaConf
-    from starVLA.model.framework import build_framework, prepare_config_for_from_pretrained
-    from starVLA.model.framework.share_tools import read_mode_config
+    from jewam.model.framework import build_framework, prepare_config_for_from_pretrained
+    from jewam.model.framework.share_tools import read_mode_config
 
     ckpt = Path(checkpoint)
     cfg = OmegaConf.load(config) if config else read_mode_config(ckpt)[0]

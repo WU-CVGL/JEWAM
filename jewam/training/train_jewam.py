@@ -11,9 +11,9 @@ from accelerate import Accelerator
 from accelerate.utils import gather_object, set_seed
 from omegaconf import OmegaConf
 
-from starVLA.dataloader import build_dataloader
-from starVLA.model.framework import build_framework, prepare_config_for_from_pretrained
-from starVLA.training.trainer_utils.trainer_tools import init_logging, setup_optimizer_and_scheduler
+from jewam.dataloader import build_dataloader
+from jewam.model.framework import build_framework, prepare_config_for_from_pretrained
+from jewam.training.trainer_utils.trainer_tools import init_logging, setup_optimizer_and_scheduler
 
 logger = logging.getLogger(__name__)
 
@@ -49,7 +49,7 @@ class NavsimValidation:
 
     def _build_navsim_eval_state(self) -> dict[str, Any]:
         """Build NAVSIM PDM scorer objects for the current validation pass."""
-        from starVLA.dataloader.navsim_vjepa_eval_dataset import (
+        from jewam.dataloader.navsim_vjepa_eval_dataset import (
             ensure_navsim_import_path,
         )
 
@@ -193,7 +193,7 @@ class NavsimValidation:
         import pandas as pd
         from dataclasses import fields
 
-        from starVLA.dataloader.navsim_vjepa_eval_dataset import (
+        from jewam.dataloader.navsim_vjepa_eval_dataset import (
             ensure_navsim_import_path,
         )
 

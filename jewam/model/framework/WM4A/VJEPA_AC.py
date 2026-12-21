@@ -8,8 +8,8 @@ import torch
 import torch.nn.functional as F
 from torchvision.transforms import functional as TVF
 
-from starVLA.model.framework.base_framework import baseframework
-from starVLA.training.trainer_utils import initialize_overwatch
+from jewam.model.framework.base_framework import baseframework
+from jewam.training.trainer_utils import initialize_overwatch
 
 logger = initialize_overwatch(__name__)
 

@@ -37,7 +37,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     self_check()
-    from starVLA.dataloader import vjepa_datasets as module
+    from jewam.dataloader import vjepa_datasets as module
 
     summary = json.loads((args.output / "preprocess_summary.json").read_text())
     assert not summary["failures"]

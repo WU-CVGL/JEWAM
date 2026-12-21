@@ -10,15 +10,15 @@ from functools import partial
 import torch
 import torch.nn as nn
 
-from starVLA.model.modules.world_model.vjepa2_1.utils.modules import (
+from jewam.model.modules.world_model.vjepa2_1.utils.modules import (
     Block,
     build_chunk_causal_block_mask,
 )
-from starVLA.model.modules.world_model.vjepa2_1.utils.patch_embed import (
+from jewam.model.modules.world_model.vjepa2_1.utils.patch_embed import (
     PatchEmbed,
     PatchEmbed3D,
 )
-from starVLA.model.modules.world_model.vjepa2_1.utils.tensors import (
+from jewam.model.modules.world_model.vjepa2_1.utils.tensors import (
     trunc_normal_,
 )
 

@@ -4,7 +4,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 PYTHON_BIN="${PYTHON_BIN:-python}"
 ACCELERATE_BIN="${ACCELERATE_BIN:-accelerate}"
-export PYTHONPATH="$repo_root:$repo_root/starVLA/eval${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$repo_root:$repo_root/jewam/eval${PYTHONPATH:+:$PYTHONPATH}"
 
 output="${OUTPUT_DIR:-data/datasets/bench2drive_vjepa_12f_command7}"
 "$PYTHON_BIN" tools/bench2drive/process_bench2drive.py \

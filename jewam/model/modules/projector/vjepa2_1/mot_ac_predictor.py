@@ -9,11 +9,11 @@
 import torch
 import torch.nn as nn
 
-from starVLA.model.modules.projector.vjepa2_1.ac_predictor import (
+from jewam.model.modules.projector.vjepa2_1.ac_predictor import (
     _attention,
     _rotate_queries_or_keys,
 )
-from starVLA.model.modules.world_model.vjepa2_1.utils.modules import (
+from jewam.model.modules.world_model.vjepa2_1.utils.modules import (
     DropPath,
     MLP,
     SwiGLUFFN,

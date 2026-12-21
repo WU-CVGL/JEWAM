@@ -4,7 +4,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 PYTHON_BIN="${PYTHON_BIN:-python}"
 ACCELERATE_BIN="${ACCELERATE_BIN:-accelerate}"
-export PYTHONPATH="$repo_root:$repo_root/starVLA/eval${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$repo_root:$repo_root/jewam/eval${PYTHONPATH:+:$PYTHONPATH}"
 
 root="${OPENSCENE_DATA_ROOT:-data/datasets/openscene}"
 exec "$PYTHON_BIN" tools/process_navsim_official.py \

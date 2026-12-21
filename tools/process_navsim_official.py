@@ -41,7 +41,7 @@ DEFAULT_METADATA_ROOT = DEFAULT_OPENSCENE_ROOT / "meta_datas/trainval"
 DEFAULT_OPENSCENE_SENSOR_ROOT = DEFAULT_OPENSCENE_ROOT / "sensor_blobs/trainval"
 DEFAULT_NAVTRAIN_FILTER = (
     REPO_ROOT
-    / "starVLA"
+    / "jewam"
     / "eval"
     / "navsim"
     / "planning"

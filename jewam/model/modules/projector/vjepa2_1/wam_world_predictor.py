@@ -9,11 +9,11 @@ import torch
 import torch.nn as nn
 from torch.utils.checkpoint import checkpoint
 
-from starVLA.model.modules.projector.vjepa2_1.ac_predictor import (
+from jewam.model.modules.projector.vjepa2_1.ac_predictor import (
     _hierarchical_layers_for_depth,
 )
-from starVLA.model.modules.projector.vjepa2_1.mot_ac_predictor import MoTACBlock
-from starVLA.model.modules.world_model.vjepa2_1.utils.tensors import trunc_normal_
+from jewam.model.modules.projector.vjepa2_1.mot_ac_predictor import MoTACBlock
+from jewam.model.modules.world_model.vjepa2_1.utils.tensors import trunc_normal_
 
 
 class VisionTransformerWAMWMPredictor(nn.Module):

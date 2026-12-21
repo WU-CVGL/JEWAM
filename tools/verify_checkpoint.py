@@ -9,7 +9,7 @@ from omegaconf import OmegaConf
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from starVLA.model.framework import build_framework, prepare_config_for_from_pretrained
+from jewam.model.framework import build_framework, prepare_config_for_from_pretrained
 
 
 def observation(model, image_dir=None):

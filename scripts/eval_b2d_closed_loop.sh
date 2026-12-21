@@ -4,7 +4,7 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 PYTHON_BIN="${PYTHON_BIN:-python}"
 ACCELERATE_BIN="${ACCELERATE_BIN:-accelerate}"
-export PYTHONPATH="$repo_root:$repo_root/starVLA/eval${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$repo_root:$repo_root/jewam/eval${PYTHONPATH:+:$PYTHONPATH}"
 
 B2D_ROOT="$(cd "${B2D_ROOT:-Bench2Drive}" && pwd)"
 CARLA_ROOT="$(cd "${CARLA_ROOT:-CARLA_0.9.15}" && pwd)"

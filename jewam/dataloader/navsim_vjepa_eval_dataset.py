@@ -285,7 +285,7 @@ def _load_scene_filter(
 ) -> SceneFilter:
     filter_path = (
         _repo_root()
-        / "starVLA"
+        / "jewam"
         / "eval"
         / "navsim"
         / "planning"

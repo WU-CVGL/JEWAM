@@ -4,13 +4,13 @@ repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$repo_root"
 PYTHON_BIN="${PYTHON_BIN:-python}"
 ACCELERATE_BIN="${ACCELERATE_BIN:-accelerate}"
-export PYTHONPATH="$repo_root:$repo_root/starVLA/eval${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH="$repo_root:$repo_root/jewam/eval${PYTHONPATH:+:$PYTHONPATH}"
 
 export OPENSCENE_DATA_ROOT="${OPENSCENE_DATA_ROOT:-$repo_root/data/datasets/openscene}"
 export NUPLAN_MAPS_ROOT="${NUPLAN_MAPS_ROOT:-$repo_root/data/maps}"
 export NAVSIM_EXP_ROOT="${NAVSIM_EXP_ROOT:-$repo_root/outputs/navsim_exp}"
 export NUPLAN_MAP_VERSION="${NUPLAN_MAP_VERSION:-nuplan-maps-v1.0}"
-runner=starVLA/eval/navsim/planning/script
+runner=jewam/eval/navsim/planning/script
 split=navtest
 cache="${METRIC_CACHE_PATH:-$NAVSIM_EXP_ROOT/metric_cache_${split}_fi1}"
 common=("train_test_split=$split" "metric_cache_path=$cache" train_test_split.scene_filter.frame_interval=1)

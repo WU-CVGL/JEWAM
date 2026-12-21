@@ -1,4 +1,4 @@
-"""NAVSIM agent wrapper for StarVLA VJEPA_WAM."""
+"""NAVSIM agent wrapper for JEWAM VJEPA_WAM."""
 
 from __future__ import annotations
 
@@ -14,12 +14,12 @@ from omegaconf import OmegaConf
 from PIL import Image
 
 from .abstract_agent import AbstractAgent
-from starVLA.model.framework.base_framework import (
+from jewam.model.framework.base_framework import (
     build_framework,
     prepare_config_for_from_pretrained,
 )
-from starVLA.model.framework.share_tools import apply_config_compat
-from starVLA.training.trainer_utils import initialize_overwatch
+from jewam.model.framework.share_tools import apply_config_compat
+from jewam.training.trainer_utils import initialize_overwatch
 
 if TYPE_CHECKING:
     from navsim.common.dataclasses import AgentInput, SensorConfig, Trajectory
@@ -210,7 +210,7 @@ def _as_pil_image(image: np.ndarray) -> Image.Image:
 
 
 class VJepaACNavsimAgent(AbstractAgent):
-    """Runs StarVLA VJEPA_WAM as a NAVSIM one-stage PDM agent."""
+    """Runs JEWAM VJEPA_WAM as a NAVSIM one-stage PDM agent."""
 
     requires_scene = False
 

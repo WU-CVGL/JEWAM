@@ -14,10 +14,10 @@ dynamic = ["dependencies"]
 dependencies = {file = ["requirements.txt"]}
 
 [tool.setuptools.packages.find]
-include = ["starVLA*"]
+include = ["jewam*"]
 
 [tool.setuptools.package-data]
-"starVLA.eval.navsim" = ["planning/script/config/**/*.yaml"]
+"jewam.eval.navsim" = ["planning/script/config/**/*.yaml"]
 
 [project.optional-dependencies]
 train = ["accelerate>=1.2", "deepspeed>=0.16", "transformers>=4.45"]
@@ -31,5 +31,5 @@ navsim = [
 test = ["pytest>=8"]
 
 [tool.pytest.ini_options]
-pythonpath = [".", "starVLA/eval"]
+pythonpath = [".", "jewam/eval"]
 testpaths = ["tests"]

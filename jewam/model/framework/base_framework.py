@@ -3,7 +3,7 @@ from pathlib import Path
 
 import torch
 
-from starVLA.model.tools import FRAMEWORK_REGISTRY
+from jewam.model.tools import FRAMEWORK_REGISTRY
 from .share_tools import apply_config_compat, read_mode_config
 
 

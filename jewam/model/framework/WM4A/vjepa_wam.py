@@ -12,9 +12,9 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from starVLA.model.framework.base_framework import baseframework
-from starVLA.model.framework.share_tools import merge_framework_config
-from starVLA.model.framework.WM4A.VJEPA_AC import (
+from jewam.model.framework.base_framework import baseframework
+from jewam.model.framework.share_tools import merge_framework_config
+from jewam.model.framework.WM4A.VJEPA_AC import (
     ARCH_NAME_MAP,
     VJEPA_AC,
     _as_bool,
@@ -25,13 +25,13 @@ from starVLA.model.framework.WM4A.VJEPA_AC import (
     _optional_int,
     _select_nested_state_dict,
 )
-from starVLA.model.modules.projector.vjepa2_1 import (
+from jewam.model.modules.projector.vjepa2_1 import (
     wam_world_predictor as vit_wam_world_predictor,
 )
-from starVLA.model.modules.world_model.vjepa2_1 import vision_transformer as vit_encoder
-from starVLA.model.modules.world_model.vjepa2_1.utils.tensors import trunc_normal_
-from starVLA.model.tools import FRAMEWORK_REGISTRY
-from starVLA.training.trainer_utils import initialize_overwatch
+from jewam.model.modules.world_model.vjepa2_1 import vision_transformer as vit_encoder
+from jewam.model.modules.world_model.vjepa2_1.utils.tensors import trunc_normal_
+from jewam.model.tools import FRAMEWORK_REGISTRY
+from jewam.training.trainer_utils import initialize_overwatch
 
 logger = initialize_overwatch(__name__)
 

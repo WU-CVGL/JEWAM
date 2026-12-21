@@ -5,8 +5,8 @@ import pytest
 import torch
 from omegaconf import OmegaConf
 
-from starVLA.model.framework import VJEPA_WAM, build_framework, prepare_config_for_from_pretrained
-from starVLA.model.modules.world_model.vjepa2_1 import vision_transformer as vit
+from jewam.model.framework import VJEPA_WAM, build_framework, prepare_config_for_from_pretrained
+from jewam.model.modules.world_model.vjepa2_1 import vision_transformer as vit
 from tools.verify_checkpoint import verify
 
 ROOT = Path(__file__).resolve().parents[1]
