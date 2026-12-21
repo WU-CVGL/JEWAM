@@ -2,10 +2,10 @@
 
 # JEWAM: Learning to Drive from the Future, Planning Trajectories in One Forward Pass
 
-Chengrui Dong<sup>1,2,3,*</sup>, Qi Xu<sup>2,*</sup>, Peidong Liu<sup>2</sup><br>
+<p>Chengrui Dong<sup>1,2,3,&#42;</sup>, Qi Xu<sup>2,&#42;</sup>, Peidong Liu<sup>2</sup></p>
 
-<sup>1</sup>Zhejiang University, <sup>2</sup>Westlake University, <sup>3</sup>Afari Intelligent Drive<br>
-<sub><sup>*</sup>Equal contribution.</sub>
+<p><sup>1</sup>Zhejiang University, <sup>2</sup>Westlake University, <sup>3</sup>Afari Intelligent Drive<br>
+<sub><sup>&#42;</sup>Equal contribution.</sub></p>
 
 [![Project page](https://img.shields.io/badge/project%20page-forgetable233.github.io%2FJEWAM-blue)](https://forgetable233.github.io/JEWAM/)
 [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-red)](https://forgetable233.github.io/JEWAM/)
