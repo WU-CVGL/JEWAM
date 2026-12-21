@@ -1,6 +1,19 @@
-# JEWAM
+<div align="center">
 
-[Project Page](https://forgetable233.github.io/JEWAM/) | [Hugging Face](https://huggingface.co/RestartZero/JEWAM) | [ModelScope](https://modelscope.cn/models/ReZero0/JEWAM)
+# JEWAM: Learning to Drive from the Future, Planning Trajectories in One Forward Pass
+
+Chengrui Dong<sup>1,2,3,*</sup>, Qi Xu<sup>2,*</sup>, Peidong Liu<sup>2</sup><br>
+
+<sup>1</sup>Zhejiang University, <sup>2</sup>Westlake University, <sup>3</sup>Afari Intelligent Drive<br>
+<sub><sup>*</sup>Equal contribution.</sub>
+
+[![Project page](https://img.shields.io/badge/project%20page-forgetable233.github.io%2FJEWAM-blue)](https://forgetable233.github.io/JEWAM/)
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-red)](https://forgetable233.github.io/JEWAM/)
+[![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow)](https://huggingface.co/RestartZero/JEWAM)
+[![ModelScope Model](https://img.shields.io/badge/ModelScope-Model-624AFF)](https://modelscope.cn/models/ReZero0/JEWAM)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+</div>
 
 ![JEWAM Teaser](assets/teaser.png)
 
