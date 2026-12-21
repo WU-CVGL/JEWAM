@@ -1,0 +1,17 @@
+_target_: navsim.agents.vjepa_ac_agent.VJepaACNavsimAgent
+_convert_: 'all'
+
+trajectory_sampling:
+  _target_: nuplan.planning.simulation.trajectory.trajectory_sampling.TrajectorySampling
+  _convert_: 'all'
+  time_horizon: 4
+  interval_length: 0.5
+
+config_yaml: ???
+ckpt_path: ???
+context_frames: 4
+future_steps: 8
+device: null
+predict_future_latents_at_inference: false
+save_latent_features: false
+save_root: ${output_dir}

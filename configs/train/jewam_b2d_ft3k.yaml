@@ -1,0 +1,129 @@
+run_id: jewam_b2d_ft3k
+run_root_dir: outputs
+output_dir: ${run_root_dir}/${run_id}
+seed: 239
+logging_backend: none
+framework:
+  name: VJEPA_WAM
+  vjepa2_1:
+    checkpoint: null
+    encoder_checkpoint: null
+    encoder_checkpoint_key: target_encoder
+    encoder_strict: true
+    predictor_checkpoint: null
+    predictor_checkpoint_key: predictor
+    predictor_strict: false
+    predictor_type: wam_ff
+    model_name: vjepa2_1_vit_giant_384
+    pretrained: false
+    img_size:
+    - 240
+    - 320
+    patch_size: 16
+    tubelet_size: 2
+    latent_chunk_size: 1
+    num_frames: 12
+    encoder_causal_mask_type: frame
+    encoder_flex_attention_block_size: 128
+    predictor_depth: 24
+    predictor_embed_dim: 768
+    predictor_num_heads: 12
+    latent_expert_dim: 768
+    ego_expert_dim: 768
+    latent_mlp_ratio: 4.0
+    ego_mlp_ratio: 4.0
+    n_output_distillation: 4
+    out_embed_dim: null
+    action_embed_dim: 3
+    pose_loss_weight: 1.0
+    eval_context_frames: 4
+    eval_future_frames: 8
+    pose_target_mode: current_frame_xy_yaw
+    pose_target_normalization: minmax_signed
+    pose_current_frame_index: 3
+    pose_min:
+    - -1.57
+    - -19.68
+    - -1.67
+    pose_max:
+    - 65.17
+    - 22.32
+    - 1.86
+    pose_clip: false
+    pose_loss_type: l1
+    use_ego_dynamic_tokens: true
+    use_driving_command_tokens: true
+    ego_dynamic_dim: 4
+    driving_command_num_classes: 7
+    dynamic_command_frame_indices:
+    - 3
+    ego_dynamic_frame_interval_sec: 0.5
+    use_activation_checkpointing: false
+    train_encoder: true
+    freeze_encoder: false
+    freeze_vjepa_mlp: false
+    freeze_predictor: false
+    detach_encoder_features: false
+    image_mean:
+    - 0.485
+    - 0.456
+    - 0.406
+    image_std:
+    - 0.229
+    - 0.224
+    - 0.225
+    dynamic_command_token_route: latent
+    use_multilayer_feature_fuse: true
+    use_ema_teacher: true
+    ema_momentum: 0.99925
+    ema_update_after_optimizer_step: true
+    teacher_encode_all_frames: true
+    student_context_frames: 4
+    use_history_ego_pose_tokens: false
+  wam:
+    context_frames: 4
+    future_frames: 8
+    latent_loss_weight: 1.0
+    use_future_latent_tokens: true
+    predictor_mask: asymmetric
+    compute_future_latent_loss: true
+    predict_future_latents_at_inference: false
+datasets:
+  vla_data:
+    dataset_py: vjepa_datasets
+    data_root_dir: data/datasets/bench2drive_vjepa_12f_command7
+    data_mix: bench2drive_train
+    frame_count: 12
+    sample_fps: 2
+    require_pose: true
+    ego_state_coordinate_mode: current_frame
+    ego_state_reference_frame_index: 3
+    ego_state_value_normalization: none
+    per_device_batch_size: 16
+    num_workers: 2
+    seed: 239
+    dataset_type: b2d
+  val_data: null
+trainer:
+  max_train_steps: 3000
+  num_warmup_steps: 200
+  save_interval: 500
+  eval_interval: 5000
+  learning_rate:
+    base: 0.0001
+    predictor: 0.0001
+    encoder: 2.0e-05
+  lr_scheduler_type: cosine_with_min_lr
+  scheduler_specific_kwargs:
+    min_lr_rate: 0.1
+  logging_frequency: 10
+  gradient_clipping: 5.0
+  gradient_accumulation_steps: 1
+  optimizer:
+    name: AdamW
+    betas:
+    - 0.9
+    - 0.95
+    eps: 1.0e-08
+    weight_decay: 0.02
+  pretrained_checkpoint: ckpts/navsim/steps_20000_pytorch_model.pt

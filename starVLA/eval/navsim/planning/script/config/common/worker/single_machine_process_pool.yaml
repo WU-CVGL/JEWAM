@@ -1,0 +1,4 @@
+_target_: nuplan.planning.utils.multithreading.worker_parallel.SingleMachineParallelExecutor
+_convert_: 'all'
+use_process_pool: True  # Use ProcessPoolExecutor to bypass the Python GIL for CPU-heavy metric caching
+max_workers: null       # Number of CPU workers to use per node, "null" means all available

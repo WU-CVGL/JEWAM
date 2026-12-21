@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jewam"
+version = "1.0.0"
+description = "Feed-forward joint world and action prediction for autonomous driving"
+readme = "README.md"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["starVLA*"]
+
+[tool.setuptools.package-data]
+"starVLA.eval.navsim" = ["planning/script/config/**/*.yaml"]
+
+[project.optional-dependencies]
+train = ["accelerate>=1.2", "deepspeed>=0.16", "transformers>=4.45"]
+navsim = [
+    "nuplan-devkit @ git+https://github.com/motional/nuplan-devkit.git@ce3c323af01c0d7ec5672f7832ef53f9c679aab0",
+    "hydra-core>=1.3", "pyquaternion", "pandas>=2", "shapely>=2", "ray>=2",
+    "psutil", "tqdm", "geopandas", "pyogrio", "rasterio", "pyarrow",
+    "opencv-python-headless", "scikit-learn", "retry", "aioboto3", "aiofiles",
+    "pytorch-lightning", "matplotlib",
+]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "starVLA/eval"]
+testpaths = ["tests"]
