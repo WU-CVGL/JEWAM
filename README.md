@@ -8,6 +8,7 @@
 <sub><sup>&#42;</sup>Equal contribution.</sub></p>
 
 [![Project page](https://img.shields.io/badge/project%20page-JEWAM-blue)](https://forgetable233.github.io/JEWAM/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.45006-b31b1b)](https://arxiv.org/abs/2612.45006)
 [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-red)](https://forgetable233.github.io/JEWAM/)
 [![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow)](https://huggingface.co/RestartZero/JEWAM)
 [![ModelScope Model](https://img.shields.io/badge/ModelScope-Model-624AFF)](https://modelscope.cn/models/ReZero0/JEWAM)
